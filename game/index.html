@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Last Night — a point and click tale</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="game">
+  <canvas id="scene" width="1280" height="560" role="img" aria-label="The lighthouse scene"></canvas>
+
+  <section id="dialogue" aria-live="polite">
+    <span id="speaker">MARA</span>
+    <p id="line">The lamp is out, and the storm is coming.</p>
+  </section>
+
+  <section id="inventory-bar">
+    <span id="inventory-label">PACK</span>
+    <div id="inventory"></div>
+    <button id="sound-toggle" type="button">Sound: on (M)</button>
+  </section>
+
+  <p id="hint">Locked. The brass key should open it.</p>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
